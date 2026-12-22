@@ -4,9 +4,9 @@
 
 Лёгкий и минималистичный оверлей мониторинга FPS, CPU, GPU, RAM, VRAM и заряда беспроводной мыши для Windows, написанный на Rust с нулевой фоновой нагрузкой.
 
-![GlassHUD Demo](docs/media/glasshud_demo.gif)
+![GlassHUD Demo](docs/media/demo.gif)
 
-![GlassHUD Preview](docs/media/glasshud_preview.png)
+![GlassHUD Preview](docs/media/preview.png)
 
 ## Возможности
 - **FPS, Frametime и 1% Low** через нативный ETW (`DXGI` + `D3D9` + `DXGKRNL`) без инжекта DLL в игры (безопасно для античитов).

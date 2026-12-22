@@ -4,9 +4,9 @@
 
 轻量、极简的 Windows 性能监控悬浮窗，使用 Rust 编写，近乎零后台占用，支持监控 FPS、CPU、GPU、RAM、VRAM 和无线鼠标电量。
 
-![GlassHUD Demo](docs/media/glasshud_demo.gif)
+![GlassHUD Demo](docs/media/demo.gif)
 
-![GlassHUD Preview](docs/media/glasshud_preview.png)
+![GlassHUD Preview](docs/media/preview.png)
 
 ## 功能特性
 - **FPS、帧时间与 1% Low**：基于原生 Windows ETW（`DXGI` + `D3D9` + `DXGKRNL`），无需向游戏注入 DLL，安全兼容反作弊。

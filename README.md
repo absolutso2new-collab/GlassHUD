@@ -4,9 +4,9 @@
 
 Lightweight, minimalist Windows monitoring overlay for FPS, CPU, GPU, RAM, VRAM, and wireless mouse battery, written in Rust with near-zero background overhead.
 
-![GlassHUD Demo](docs/media/glasshud_demo.gif)
+![GlassHUD Demo](docs/media/demo.gif)
 
-![GlassHUD Preview](docs/media/glasshud_preview.png)
+![GlassHUD Preview](docs/media/preview.png)
 
 ## Features
 - **FPS, Frametime & 1% Low** via native Windows ETW (`DXGI` + `D3D9` + `DXGKRNL`) with zero DLL injection (anti-cheat safe).
