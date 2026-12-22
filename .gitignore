@@ -1,0 +1,22 @@
+# Rust build artifacts
+/target/
+/booster/
+/installer/target/
+
+# Release & installer build outputs
+/dist/
+/installer/payload/
+
+# Vendor installer binaries (download separately or attach to GitHub Releases)
+/vendor_dl/PawnIO_setup.exe
+/vendor_dl/modules.zip
+/vendor_dl/modules/
+
+# Local signing certs, logs, temp files
+*.cer
+*.pfx
+*.log
+*.tmp
+debug.txt
+diag.txt
+crash.log*
